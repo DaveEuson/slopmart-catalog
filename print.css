@@ -1,0 +1,53 @@
+/* The Want Book on paper: US Letter, black on white. On a phone the same pages flow. */
+@font-face{font-family:"Jost";src:url(fonts/jost.woff2) format("woff2");font-weight:300 900}
+@font-face{font-family:"EB Garamond";src:url(fonts/ebgaramond.woff2) format("woff2");font-weight:500 700}
+@font-face{font-family:"Arimo";src:url(fonts/arimo.woff2) format("woff2");font-weight:400 700}
+@page{size:letter;margin:0}
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#ddd;color:#000;font:13.5px/1.25 Arimo,Arial,Helvetica,sans-serif}
+h1,h2,h3,p{margin:0}
+nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:10px 16px;background:#fff;border-bottom:4px solid #d8303a;font:500 15px Jost,Futura,sans-serif}
+nav a{color:#000}nav button{font:700 16px Jost,Futura,sans-serif;color:#fff;background:#d8303a;border:0;padding:10px 18px;cursor:pointer}
+:focus-visible{outline:3px solid #000;outline-offset:2px}
+main{padding:20px 10px}
+.sheet{position:relative;display:flex;flex-direction:column;gap:14px;background:#fff;margin:0 auto 20px;padding:24px 20px;max-width:816px}
+.sheet img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1) brightness(1.35) contrast(.95);border:1px solid #000}
+.sheet footer{display:flex;justify-content:space-between;gap:12px;margin-top:auto;padding-top:8px;border-top:1px solid #000;font:13px/1.25 Arimo,Arial,sans-serif}
+h2{font:900 34px/1 Jost,Futura,sans-serif;letter-spacing:-.02em;border-bottom:4px solid #000;padding-bottom:8px}
+h2 span{font-weight:300}h2.ser{font:600 32px/1 "EB Garamond",Georgia,serif}h2.ser small{font-size:20px;font-style:italic}
+.logo{font:900 italic 30px/1 Jost,Futura,sans-serif;letter-spacing:-.02em}
+.six{display:grid;gap:20px}
+article{position:relative;display:flow-root}
+article .shot{float:left;width:56%;margin:2px 12px 6px 0}
+article h3{font:700 17px/1.1 Jost,Futura,sans-serif;margin-bottom:5px}
+.line{clear:both;display:flex;justify-content:space-between;gap:10px;border-top:1px solid #000;padding-top:4px;font-size:14px}
+.line span{white-space:nowrap}.line b{text-align:right}
+.gone{position:absolute;left:8px;top:52px;background:#fff;border:3px solid #000;padding:2px 6px;font:900 17px Jost,sans-serif;transform:rotate(-12deg)}
+.big{margin:auto;text-align:center;font:500 20px/1.3 "EB Garamond",Georgia,serif}.big h2{border:0;font-size:40px}
+.cover{text-align:center}.cover .over{font:600 26px "EB Garamond",Georgia,serif}.cover h1{font:600 74px/.9 "EB Garamond",Georgia,serif}
+.when{display:flex;justify-content:space-between;font:600 24px "EB Garamond",Georgia,serif}.cover .logo{font-size:58px}.until{font-weight:700}
+.letter{font:500 19px/1.45 "EB Garamond",Georgia,serif}.letter .from{border-bottom:1px solid #000;padding-bottom:10px;font-style:italic}
+.letter .sign{font:italic 600 38px/1 "EB Garamond",Georgia,serif}
+table{width:100%;border-collapse:collapse}th,td{border:1px solid #000;padding:7px 8px;text-align:left;vertical-align:top}th{font:700 14px Jost,sans-serif}
+.guide td{font-size:16px}.guide td:first-child{width:28%;font-weight:700}
+.ad,.really{border:3px solid #000;padding:14px;text-align:center;font-size:18px}
+.two{display:grid;gap:18px}.form h3{font:700 16px Jost,sans-serif;margin-bottom:6px}
+.ul{display:flex;gap:8px;align-items:end;height:32px}.ul i{flex:1;border-bottom:1px solid #000}
+.bx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.bx span::before{content:"";display:inline-block;width:12px;height:12px;border:1px solid #000;margin-right:6px;vertical-align:-1px}
+.form .nm{width:44%}.sum td{text-align:right;font-weight:700}
+.mail{display:grid;gap:30px;border-top:2px dashed #000;padding-top:24px}.label{font:16px/1.5 "Courier New",monospace}
+@media print,(min-width:860px){
+  .sheet{width:8.5in;height:11in;max-width:none;padding:.5in .5in .4in;overflow:hidden}
+  .six{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,2.86in);gap:.14in .3in}
+  article{font-size:15px}article h3{font-size:20px}article .shot{width:56%}
+  article:nth-child(4n+3) .shot,article:nth-child(4n+4) .shot{float:right;margin:2px 0 6px 12px}
+  .two{grid-template-columns:1fr 1fr;gap:.4in}
+  .letter{font-size:24px;gap:20px}.guide td{font-size:19px;padding:12px}.guide>p{font-size:16px}.form tr{height:38px}
+  .cover h1{font-size:112px}.cover .over{font-size:35px}
+  .mail{grid-template-columns:1fr 1fr;min-height:3.6in}.mail .label{align-self:center}
+}
+@media print{
+  nav{display:none}body{background:#fff}main{padding:0}
+  .sheet{margin:0;break-after:page;break-inside:avoid}.sheet:last-child{break-after:auto}
+}
